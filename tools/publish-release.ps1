@@ -40,7 +40,7 @@ if (Test-Path -LiteralPath $gameZipPath) { Remove-Item -LiteralPath $gameZipPath
 Write-Host "Packing playable build -> $gameZipPath ..."
 $zip = [IO.Compression.ZipFile]::Open($gameZipPath, [IO.Compression.ZipArchiveMode]::Create)
 try {
-  $excludeRegex = '^(views|shinjuku-west_BackUpThisFolder_ButDontShipItWithYourGame)(\\|$)'
+  $excludeRegex = '^(views|shinjuku-west_BackUpThisFolder_ButDontShipItWithYourGame)(\\|$)|^(play|silent)\.cmd$'
   $count = 0
   Get-ChildItem -LiteralPath $exportDir -Recurse -File | ForEach-Object {
     $rel = $_.FullName.Substring($exportDir.Length + 1)
@@ -119,7 +119,7 @@ $releaseNotes = if ($Notes) {
 @"
 ## 游玩方式（Windows x64，无需安装 Unity）
 1. 下载 ``$gameZipName`` 并解压；
-2. 双击目录里的 ``play.cmd`` 直接开始游戏（支持 D3D11 显卡）。
+2. 双击目录里的 ``shinjuku-west.exe`` 直接开始游戏（已内置默认 D3D11 与 1600×900 窗口模式）。
 
 ## 开发者同步（跨机恢复 Unity 工程）
 ``````powershell

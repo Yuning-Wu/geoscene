@@ -8,7 +8,7 @@
 
 - **在另一台 Windows 电脑直接游玩（无需安装 Unity）**：
   1. 前往本仓库的 **GitHub Releases**，下载最新的 `shinjuku-west-<tag>-win64.zip`；
-  2. 解压后双击目录里的 `play.cmd` 即可启动。
+  2. 解压后双击目录里的 `shinjuku-west.exe` 即可直接启动（已内置默认 D3D11 与 1600×900 窗口模式）。
 - **在另一台开发机恢复完整 Unity 工程**：
   ```powershell
   git clone https://github.com/Yuning-Wu/geoscene.git

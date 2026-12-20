@@ -302,8 +302,11 @@ public static partial class WestBake {
  public static void Player(){
   PlayerSettings.runInBackground=false;
   PlayerSettings.companyName="GeoScene";PlayerSettings.fullScreenMode=FullScreenMode.Windowed;PlayerSettings.resizableWindow=true;
+  PlayerSettings.defaultIsNativeResolution=false;
   PlayerSettings.productName="Shinjuku West";
   PlayerSettings.defaultScreenWidth=1600;PlayerSettings.defaultScreenHeight=900;
+  PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.StandaloneWindows64,false);
+  PlayerSettings.SetGraphicsAPIs(BuildTarget.StandaloneWindows64,new[]{GraphicsDeviceType.Direct3D11});
   EditorBuildSettings.scenes=new[]{new EditorBuildSettingsScene(outPath,true)};
   string dataDir=System.Environment.GetEnvironmentVariable("GEO_DATA");
   string folder=string.IsNullOrEmpty(dataDir)?"D:/data/geoscene/exports/shinjuku-west":Path.Combine(dataDir,"exports","shinjuku-west");

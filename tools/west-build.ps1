@@ -42,11 +42,9 @@ if ((Test-Path -LiteralPath $track) -and !(Test-Path -LiteralPath "$out/battle.w
  Copy-Item -LiteralPath $track -Destination "$out/battle.wav"
 }
 Copy-Item "$PSScriptRoot/west.md" "$out/readme.md"
-if (!(Test-Path -LiteralPath "$out/play.cmd")) {
- @('@echo off','start "" /D "%~dp0." "%~dp0shinjuku-west.exe" -force-d3d11 -screen-fullscreen 0') | Set-Content -Encoding ascii -LiteralPath "$out/play.cmd"
-}
-if (!(Test-Path -LiteralPath "$out/silent.cmd")) {
- @('@echo off','start "" /D "%~dp0." "%~dp0shinjuku-west.exe" -silent -noaudio -force-d3d11 -screen-fullscreen 0') | Set-Content -Encoding ascii -LiteralPath "$out/silent.cmd"
+foreach ($legacy in 'play.cmd','silent.cmd') {
+ $p=Join-Path $out $legacy
+ if (Test-Path -LiteralPath $p -PathType Leaf) { Remove-Item -LiteralPath $p -Force }
 }
 & "$PSScriptRoot/west-check.ps1"
 if ($CheckDuel) {
