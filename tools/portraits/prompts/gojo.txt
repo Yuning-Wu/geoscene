@@ -1,0 +1,21 @@
+Use the built-in image generation tool (the imagegen skill) to create ONE image, then save it to this exact absolute path:
+
+C:\Users\84544\.t3\scratch\2026-12-20-unity-6-3astra-2e35ca68\gen\gojo.png
+
+This is a cut-in portrait for a personal, non-commercial fan game. A reference render is attached so you can match the character design; use it only as visual reference for hair, face, eyes and uniform.
+
+Subject: Satoru Gojo, the character from Jujutsu Kaisen, in his Shinjuku Showdown look (adult, no blindfold, eyes visible).
+
+Framing: half-body bust, waist-up, facing the viewer, centred, head and shoulders prominent with a little headroom. Square 1:1 composition.
+
+Character details:
+- Short spiky white/silver hair, spiky strands swept upward and outward.
+- Bright cyan-blue eyes with a faint luminous glow.
+- Black high-collared jujutsu high uniform jacket.
+- Calm, confident expression with a slight smirk.
+
+Style: flat cel-shaded 2D anime illustration. Clean, bold line art, hard-edged two-tone shading, flat colour fills, minimal gradient. The look of an anime colour page or a character cut-in card. Not photorealistic, not 3D, not painterly.
+
+Background: fully transparent (real alpha channel), no backdrop, no scenery, no text, no caption, no watermark, no border, no frame.
+
+Constraints: keep the whole head inside the frame with margin; do not crop the top of the hair. One single character only.

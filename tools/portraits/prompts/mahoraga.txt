@@ -1,0 +1,22 @@
+Use the built-in image generation tool (the imagegen skill) to create ONE image, then save it to this exact absolute path:
+
+C:\Users\84544\.t3\scratch\2026-12-20-unity-6-3astra-2e35ca68\gen\mahoraga.png
+
+This is a cut-in portrait for a personal, non-commercial fan game.
+
+Subject: Mahoraga, the Divine General shikigami from Jujutsu Kaisen. A non-human, monstrous creature.
+
+Framing: half-body bust, waist-up, facing the viewer, centred. Square 1:1 composition.
+
+Character details:
+- Dark charcoal-grey humanoid body with a pale bone-white trim.
+- Four large feathered-looking wings that unfold and sweep up and outward from its eye sockets, two per side, layered and tapered.
+- Blind, empty eye sockets banded in pale bone white, with small glowing red points deep inside. No human pupils.
+- A wide mouth with a row of bared pale fangs.
+- The eight-handled wheel (a spoked wheel with eight spokes and a hub) floating immediately above and behind its head, straight and symmetrical.
+
+Style: flat cel-shaded 2D anime illustration. Clean, bold line art, hard-edged two-tone shading, flat colour fills, minimal gradient. The look of an anime colour page or a character cut-in card. Not photorealistic, not 3D, not painterly.
+
+Background: fully transparent (real alpha channel), no backdrop, no scenery, no text, no caption, no watermark, no border, no frame.
+
+Constraints: keep the whole head, the wheel and the wing tips inside the frame with margin. One single creature only.

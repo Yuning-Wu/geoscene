@@ -1,0 +1,46 @@
+.venv/
+__pycache__/
+.vs/
+.idea/
+*.user
+*.csproj
+*.sln
+*.slnx
+*.log
+*.env
+.env*
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild*/
+unity/[Ll]ogs/
+unity/UserSettings/
+unity/MemoryCaptures/
+unity/Recordings/
+unity/Assets/StreamingAssets/aa/
+unity/Assets/PLATEAU/Datasets/
+unity/Assets/PLATEAU/SavedAssets/
+
+# Local build/release staging and obsolete local drafts
+dist/
+assets/portrait-drafts/
+
+# Heavy binary assets distributed via GitHub Releases (tools/sync-assets.ps1).
+# Keep *.meta tracked in Git so Unity GUIDs stay identical across machines.
+unity/Assets/survey/west.asset
+unity/Assets/survey/district.asset
+unity/Assets/survey/walk.asset
+unity/Assets/duel/street.asset
+unity/Assets/survey/data/*
+!unity/Assets/survey/data/*.meta
+unity/Assets/survey/street/*.bin
+unity/Assets/survey/street/*.jpg
+unity/Assets/survey/street/*.jpeg
+unity/Assets/survey/street/*.png
+unity/Assets/survey/street/*.hdr
+unity/Assets/survey/street/*.exr
+unity/Assets/survey/street/*.tga
+unity/Assets/survey/street/*.wav
+unity/Assets/survey/street/*.bytes
+unity/Assets/duel/resources/*
+!unity/Assets/duel/resources/*.meta

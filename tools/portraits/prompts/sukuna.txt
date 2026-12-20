@@ -1,0 +1,22 @@
+Use the built-in image generation tool (the imagegen skill) to create ONE image, then save it to this exact absolute path:
+
+C:\Users\84544\.t3\scratch\2026-12-20-unity-6-3astra-2e35ca68\gen\sukuna.png
+
+This is a cut-in portrait for a personal, non-commercial fan game. A manga panel of the same character is attached as visual reference for his design and facial markings only; ignore its background, composition and lettering.
+
+Subject: Ryomen Sukuna, the antagonist of Jujutsu Kaisen, as he appears during the Shinjuku Showdown arc while possessing Megumi Fushiguro's body. So: Megumi's black hair, Sukuna's face.
+
+Framing: half-body bust, waist-up, facing the viewer, centred, head and shoulders prominent with a little headroom. Square 1:1 composition.
+
+Character details:
+- Short black spiky hair, bristling upward and outward in sharp points.
+- Red eyes with sharp, narrowed, menacing lids.
+- Black tattoo-like markings on the face: one short horizontal bar under each eye, and a tapered stroke running down each cheek from the outer eye corner. Keep them sparse and clean.
+- Dark high-collared outfit.
+- Cold, arrogant, faintly amused expression.
+
+Style: flat cel-shaded 2D anime illustration. Clean, bold line art, hard-edged two-tone shading, flat colour fills, minimal gradient. The look of an anime colour page or a character cut-in card. Not photorealistic, not 3D, not painterly.
+
+Background: fully transparent (real alpha channel), no backdrop, no scenery, no text, no caption, no watermark, no border, no frame.
+
+Constraints: keep the whole head inside the frame with margin; do not crop the top of the hair. One single character only.
